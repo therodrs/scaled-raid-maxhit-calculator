@@ -20,6 +20,6 @@ The page is a single self-contained `index.html` file with embedded CSS, JavaScr
 
 ## Live calculator
 
-[https://zhandaly.github.io/scaled-raid-maxhit-calculator/](https://zhandaly.github.io/scaled-raid-maxhit-calculator/)
+[https://therodrs.github.io/scaled-raid-maxhit-calculator/](https://therodrs.github.io/scaled-raid-maxhit-calculator/)
 
 After merging to `main`, enable GitHub Pages from the repository **Settings → Pages**, using the `main` branch and `/ (root)` folder.
